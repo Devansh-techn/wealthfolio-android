@@ -1,0 +1,14 @@
+{
+    "schema":  1,
+    "packageName":  "in.wealthfolio.wealthfolio",
+    "version":  "1.0.1",
+    "versionCode":  2,
+    "apkUrl":  "https://github.com/Devansh-techn/wealthfolio-android/releases/download/v1.0.1/WealthFolio.apk",
+    "apkSize":  59015703,
+    "sha256":  "71137936ba6d251321c18f4fff6c4a80a6de6af7a764f3d1501f2e199b115bb4",
+    "signingCertSha256":  "913849ff09544e0d4c19f54119af139dc1f4983f122f37fb02a895d578dcc065",
+    "releaseNotes":  "In-app updates with download verification. Account deletion now matches the website, with sign-in again when needed and a clear confirmation screen. Clearer session-expired message. Android always asks you to confirm an update.",
+    "mandatory":  false,
+    "minSupportedVersionCode":  1,
+    "publishedAt":  "2026-12-09"
+}
