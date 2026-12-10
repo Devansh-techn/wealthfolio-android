@@ -1,14 +1,14 @@
 {
-    "schema": 1,
-    "packageName": "in.wealthfolio.wealthfolio",
-    "version": "1.0.2",
-    "versionCode": 3,
-    "apkUrl": "https://github.com/Devansh-techn/wealthfolio-android/releases/download/v1.0.2/WealthFolio.apk",
-    "apkSize": 59015703,
-    "sha256": "b055b17bf895f8d3a0a16d761aada2728d65f06933587f76ef1e2d9253c9b4d8",
-    "signingCertSha256": "913849ff09544e0d4c19f54119af139dc1f4983f122f37fb02a895d578dcc065",
-    "releaseNotes": "Fixes the portfolio P&L for periods that include your first investment: 1M, 3M, 1Y and ALL now measure from what you paid, matching the website. Chart values never use a price from a later date.",
-    "mandatory": false,
-    "minSupportedVersionCode": 1,
-    "publishedAt": "2026-12-10"
+    "schema":  1,
+    "packageName":  "in.wealthfolio.wealthfolio",
+    "version":  "1.0.3",
+    "versionCode":  4,
+    "apkUrl":  "https://github.com/Devansh-techn/wealthfolio-android/releases/download/v1.0.3/WealthFolio.apk",
+    "apkSize":  59015703,
+    "sha256":  "a694da7353a17b5bd34e70ac50df10ace1a1a0a828fc58a2ed66aa6757f1b4aa",
+    "signingCertSha256":  "913849ff09544e0d4c19f54119af139dc1f4983f122f37fb02a895d578dcc065",
+    "releaseNotes":  "The About screen now shows the version of WealthFolio that is actually installed. No other changes.",
+    "mandatory":  false,
+    "minSupportedVersionCode":  1,
+    "publishedAt":  "2026-12-10"
 }
